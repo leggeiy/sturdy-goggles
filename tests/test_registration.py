@@ -13,5 +13,5 @@ def test_add_new_user():
 def test_add_existing_user():
     users = initialize_users()
     result = add_user(users, "user1", "password1")
-    assert result == "Pengguna dengan username ini sudah terdaftar."
+    assert result == "Username Sudah Dipakai"
     assert users["user1"] == "password1"
